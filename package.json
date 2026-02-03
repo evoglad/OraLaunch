@@ -1,0 +1,29 @@
+{
+  "name": "oralaunch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "build": {
+    "appId": "om.gov.moh.oracleformlauncher",
+    "protocols": [
+      {
+        "name": "Oracle Form",
+        "schemes": [
+          "oracleform"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^36.2.0",
+    "electron-builder": "^26.0.12"
+  }
+}
